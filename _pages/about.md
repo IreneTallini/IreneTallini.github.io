@@ -18,7 +18,7 @@ selected_papers: false
 social: false
 ---
 
-I am a Machine Learning Researcher in Mechanistic Interpretability at the [LADE Lab](https://www.areasciencepark.it/), Area Science Park (Trieste, Italy), working with Dr. Alberto Cazzaniga. My current work focuses on targeted activation steering for LLMs — I developed Locus, a method combining attention-head selection with subspace projection — and on training-time weight compression, through Weight Pair Encoding, which induces a smaller grammar in neural network weights.
+I am a Machine Learning Researcher in AI Interpretability at the [LADE Lab](https://www.areasciencepark.it/infrastrutture-di-ricerca/data-engineering-lade/), Area Science Park (Trieste, Italy), working with Dr. Alberto Cazzaniga. My current work focuses on targeted activation steering for LLMs and on training-time weight compression.
 
 I completed my PhD in Computer Science at [Sapienza University of Rome](https://www.uniroma1.it/en/pagina-strutturale/home) in May 2024, under the supervision of [Prof. Emanuele Rodolà](https://scholar.google.com/citations?user=-EH4wBYAAAAJ) (GLADIA Lab). My research focused on transformers and diffusion models for music generation, source separation and automatic music transcription, as well as neural optimal transport for vector quantile regression. After my PhD, I continued at GLADIA working on audio LLMs, interpretable steering of music generation models via activation patching, and music transcription with LLMs.
 
