@@ -113,7 +113,8 @@
       "name": "Locus: Head Selection and Subspace Projection for Targeted Activation Steering",
       "publisher": "Actionable Interpretability Workshop at COLM 2026",
       "releaseDate": "2026",
-      "authors": "I. Tallini, L. Basile, V. Maiorca, F. Locatello, A. Cazzaniga"
+      "authors": "I. Tallini, L. Basile, V. Maiorca, F. Locatello, A. Cazzaniga",
+      "url": "https://arxiv.org/abs/2609.31122"
     },
     {
       "name": "Weight Pair Encoding: Inducing a Smaller Grammar in Neural Network Weights",
