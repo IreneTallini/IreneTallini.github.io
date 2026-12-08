@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Irene Tallini",
-    "label": "Machine Learning Researcher",
+    "label": "Machine Learning Researcher — Mechanistic Interpretability, Model Compression, Music Generative AI",
     "email": "irene.tallini.ml@gmail.com",
     "location": {
-      "city": "Rome",
+      "city": "Trieste",
       "countryCode": "IT",
       "region": "Italy"
     },
@@ -18,52 +18,117 @@
         "network": "LinkedIn",
         "username": "irene-tallini",
         "url": "https://linkedin.com/in/irene-tallini-4a9908169"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "C1WjSW0AAAAJ",
+        "url": "https://scholar.google.com/citations?user=C1WjSW0AAAAJ"
       }
     ]
   },
-  "education": [
+  "work": [
     {
-      "institution": "Sapienza University of Rome",
-      "area": "Computer Science",
-      "studyType": "PhD",
-      "startDate": "2020-11",
-      "endDate": "2024-05",
-      "summary": "Research interests: deep learning for music generation, separation and note transcription, through diffusion models and transformers. Statistical inference with neural optimal transport.",
+      "name": "LADE Lab, Area Science Park, Trieste, Italy",
+      "position": "Researcher in Mechanistic Interpretability",
+      "summary": "PI: Dr. Alberto Cazzaniga",
+      "startDate": "2025-05",
       "highlights": [
-        "PhD Advisor: Prof. Emanuele Rodolà",
-        "Thesis: Deep Learning Applied to Vector Quantile Regression and Music Generation and Separation"
+        "Targeted activation steering for LLMs: developed Locus, a method combining attention-head selection with subspace projection (COLM 2026 Actionable Interpretability Workshop).",
+        "Training-time weight compression: developed Weight Pair Encoding, which induces a smaller grammar in neural network weights (NeurIPS 2026 AXIOM Workshop)."
       ]
     },
     {
-      "institution": "Technion - Israel Institute of Technology",
+      "name": "GLADIA Lab, Sapienza University of Rome, Italy",
+      "position": "Researcher in Audio LLMs",
+      "summary": "PI: Prof. Emanuele Rodolà",
+      "startDate": "2024-03",
+      "endDate": "2024-06",
+      "highlights": ["Interpretable steering of music generation models via activation patching.", "Automatic music transcription with LLMs."]
+    },
+    {
+      "name": "WSENSE Srl. and Sapienza University of Rome, Italy",
+      "position": "Underwater Internet of Things Researcher",
+      "startDate": "2020-04",
+      "endDate": "2020-10",
+      "highlights": ["Designed and tested communication protocols for networks of autonomous underwater vehicles."]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Sapienza University of Rome, Italy",
+      "area": "Computer Science",
+      "studyType": "PhD in Computer Science",
+      "startDate": "2020-11",
+      "endDate": "2024-05",
+      "courses": [
+        "Advisor: Prof. Emanuele Rodolà (GLADIA Lab)",
+        "Thesis: \"Deep Learning Applied to Vector Quantile Regression and Music Generation and Separation\"",
+        "Transformers and diffusion models for music generation, source separation and automatic music transcription; neural optimal transport for vector quantile regression."
+      ]
+    },
+    {
+      "institution": "Technion – Israel Institute of Technology, Haifa, Israel",
       "area": "Computer Science",
       "studyType": "Visiting PhD Student",
       "startDate": "2023-03",
       "endDate": "2023-08",
-      "summary": "Research topic: vector quantile regression, a statistical inference method based on optimal transport",
-      "highlights": ["PhD Advisor: Prof. Alex Bronstein"]
+      "courses": ["Advisor: Prof. Alex Bronstein", "Vector quantile regression and neural optimal transport for statistical inference."]
     },
     {
-      "institution": "Sapienza University of Rome",
+      "institution": "Northeastern University, Boston, MA",
+      "area": "Sapienza–Northeastern Agreement",
+      "studyType": "Joint PhD Student",
+      "startDate": "2020-09",
+      "endDate": "2021-10",
+      "courses": [
+        "Advisors: Prof. Chiara Petrioli (Sapienza), Prof. Stefano Basagni (Northeastern)",
+        "Communication protocols and localization for autonomous underwater vehicles."
+      ]
+    },
+    {
+      "institution": "Sapienza University of Rome, Italy",
       "area": "Computer Science",
-      "studyType": "Master of Science",
+      "studyType": "M.S. in Computer Science",
       "startDate": "2017-09",
       "endDate": "2020-01",
-      "highlights": ["Thesis: Hamiltonian Spectrum Alignment and Applications to Partial Functional Correspondence", "Advisor: Prof. Emanuele Rodolà"]
+      "courses": [
+        "Advisor: Prof. Emanuele Rodolà",
+        "Thesis: \"Hamiltonian Spectrum Alignment and Applications to Partial Functional Correspondence\" — localizing regions of 3D shapes and reconstructing 2D shapes from their Laplacian spectrum alone."
+      ]
     },
     {
-      "institution": "Sapienza University of Rome",
+      "institution": "Sapienza University of Rome, Italy",
       "area": "Mathematics",
-      "studyType": "Bachelor of Science",
+      "studyType": "B.S. in Mathematics",
       "startDate": "2013-09",
       "endDate": "2017-07",
-      "highlights": [
-        "Thesis: Probabilistic Algorithms for Dimensionality Reduction in Euclidean Spaces",
-        "Advisors: Prof. Flavio Chierichetti and Prof. Alessandro Panconesi"
+      "courses": [
+        "Advisors: Prof. Flavio Chierichetti, Prof. Alessandro Panconesi",
+        "Thesis: \"Probabilistic Algorithms for Dimensionality Reduction in Euclidean Spaces\" — a generalization of the Johnson–Lindenstrauss lemma for random projections."
       ]
     }
   ],
   "publications": [
+    {
+      "name": "Locus: Head Selection and Subspace Projection for Targeted Activation Steering",
+      "publisher": "Actionable Interpretability Workshop at COLM 2026",
+      "releaseDate": "2026",
+      "authors": "I. Tallini, L. Basile, V. Maiorca, F. Locatello, A. Cazzaniga"
+    },
+    {
+      "name": "Weight Pair Encoding: Inducing a Smaller Grammar in Neural Network Weights",
+      "publisher": "AXIOM Workshop at NeurIPS 2026",
+      "releaseDate": "2026",
+      "authors": "I. Tallini*, D. Solombrino*, A. Cazzaniga, E. Rodolà",
+      "url": "https://arxiv.org/abs/2609.31564"
+    },
+    {
+      "name": "Activation Patching for Interpretable Steering in Music Generation",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2025",
+      "authors": "S. Facchiano, G. Strano, D. Crisostomi, I. Tallini, T. Mencattini, F. Galasso, E. Rodolà",
+      "url": "https://arxiv.org/abs/2504.04479"
+    },
     {
       "name": "Vector Quantile Regression on Manifolds",
       "publisher": "AISTATS 2024",
@@ -87,67 +152,63 @@
       "url": "https://openreview.net/forum?id=DUZbGAXcyL"
     },
     {
+      "name": "Localizing Autonomous Underwater Vehicles: Experimental Evaluation of a Long Baseline Method",
+      "publisher": "IEEE WCNEE 2021",
+      "releaseDate": "2021",
+      "summary": "Best Paper Award Runner Up",
+      "authors": "I. Tallini, L. Iezzi, P. Gjanci, C. Petrioli, and S. Basagni",
+      "url": "https://ieeexplore.ieee.org/document/9600067"
+    },
+    {
       "name": "Correspondence-Free Region Localization for Partial Shape Similarity via Hamiltonian Spectrum Alignment",
       "publisher": "3DV 2019",
       "releaseDate": "2019",
       "summary": "Best Paper Award",
       "authors": "A. Rampini, I. Tallini, M. Ovsjanikov, A. M. Bronstein, and E. Rodolà",
       "url": "https://arxiv.org/abs/1906.06226"
-    },
-    {
-      "name": "Localizing Autonomous Underwater Vehicles: Experimental Evaluation of a Long Baseline Method",
-      "publisher": "DCOSS 2021 Workshop on Wireless Communications and Networking in Extreme Environments",
-      "releaseDate": "2021",
-      "summary": "Best Paper Award Runner Up",
-      "authors": "I. Tallini, L. Iezzi, P. Gjanci, C. Petrioli, and S. Basagni",
-      "url": "https://ieeexplore.ieee.org/document/9600067"
     }
   ],
-  "work": [
+  "awards": [
     {
-      "name": "Sapienza University of Rome",
-      "position": "Research Contract",
-      "startDate": "2024-05",
-      "endDate": "2024-08"
+      "title": "ICLR 2024 Oral (top 1.2%)",
+      "date": "2024",
+      "awarder": "ICLR",
+      "summary": "Multi-source diffusion models for simultaneous music generation and separation"
     },
     {
-      "name": "WSENSE Srl.",
-      "position": "Underwater Internet of Things Researcher",
-      "startDate": "2020-07",
-      "endDate": "2020-10"
+      "title": "Best Paper Award Runner-up",
+      "date": "2021",
+      "awarder": "IEEE WCNEE 2021"
     },
     {
-      "name": "Sapienza University of Rome",
-      "position": "Underwater Internet of Things Researcher",
-      "summary": "SENSES Lab, Computer Science Dept.",
-      "startDate": "2020-02",
-      "endDate": "2020-07"
+      "title": "Best Paper Award",
+      "date": "2019",
+      "awarder": "International Conference on 3D Vision (3DV) 2019"
     }
   ],
   "skills": [
     {
+      "name": "Research Areas",
+      "keywords": [
+        "Mechanistic Interpretability",
+        "LLM activation steering",
+        "Training-time NN compression",
+        "Generative AI (diffusion models, Transformers)",
+        "Audio/music processing",
+        "Neural optimal transport"
+      ]
+    },
+    {
+      "name": "ML/DL Frameworks",
+      "keywords": ["PyTorch (primary)", "JAX", "Flax", "TensorFlow", "Hugging Face Transformers"]
+    },
+    {
       "name": "Programming Languages",
-      "keywords": ["Python", "Matlab", "C++"]
+      "keywords": ["Python", "C++", "Matlab"]
     },
     {
-      "name": "Machine Learning Libraries",
-      "keywords": ["PyTorch", "TensorFlow", "JAX", "Flax"]
-    },
-    {
-      "name": "Operating Systems",
-      "keywords": ["Linux", "MacOS", "Windows"]
-    },
-    {
-      "name": "Computing",
-      "keywords": ["AWS", "University Clusters", "Personal Server Maintenance"]
-    },
-    {
-      "name": "Versioning",
-      "keywords": ["Git", "GitHub"]
-    },
-    {
-      "name": "Other Tools",
-      "keywords": ["Arduino", "ROS", "Docker"]
+      "name": "Infrastructure & Tools",
+      "keywords": ["HPC clusters", "AWS", "Linux server administration", "Docker", "Git/GitHub", "Weights & Biases", "Jupyter"]
     }
   ],
   "languages": [
